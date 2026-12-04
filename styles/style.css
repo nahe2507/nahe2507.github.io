@@ -34,8 +34,3 @@ h1 {
   color: #513371;
   text-shadow: 2px 2px 2px black;
 }
-
-.done {
-  color: darkseagreen;
-  text-decoration: line-through solid black 2px;
-}
